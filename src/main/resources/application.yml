@@ -1,0 +1,11 @@
+server:
+  port: 8080
+
+anthropic:
+  # Spring resolves ${...} from environment variables at startup.
+  # Set ANTHROPIC_API_KEY in your shell before running — never hardcode here.
+  api-key: ${ANTHROPIC_API_KEY}
+
+logging:
+  level:
+    com.kickoff: DEBUG
