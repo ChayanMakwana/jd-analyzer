@@ -1,0 +1,28 @@
+# --- Secrets (NEVER commit these) ---
+.env
+*.env.local
+application-local.yml
+application-local.yaml
+
+# --- Maven build output ---
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# --- IDE files ---
+.idea/
+*.iml
+.eclipse/
+.settings/
+.classpath
+.project
+*.swp
+
+# --- OS files ---
+.DS_Store
+Thumbs.db
+
+# --- Logs ---
+*.log
+logs/
